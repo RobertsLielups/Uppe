@@ -1,4 +1,4 @@
-console.log("hello world")
+console.log("hello world".toUpperCase())
 
 console.error("Hello World");
 console.warn("Hello World");
@@ -10,3 +10,33 @@ const message = "Hello World";
 console.log(message);
 const messages = "Hello World";
 console.log(messages);
+
+console.log(true)
+console.log(
+    ['text1', "text2", 3,3]
+)
+console.log(
+    {
+        text: "janis",
+        teksts: "juris",
+        cipars: 2
+    }
+)
+const animals =["a","s","d"]
+console.log(animals [1])
+
+const dog = {
+    name: "reksis",
+    middleName: "rekito",
+    age: 42
+}
+console.log(dog.name)
+
+let number = 1
+let number1 = 4
+
+console.log(number+number1+number1)
+
+let number = 5
+
+console.log(number+number1)
