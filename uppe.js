@@ -32,11 +32,13 @@ const dog = {
 }
 console.log(dog.name)
 
-let number = 1
+let number = 12
 let number1 = 4
 
 console.log(number+number1+number1)
 
-let number = 5
+
+
+number = 53
 
 console.log(number+number1)
